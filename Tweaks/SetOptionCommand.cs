@@ -159,7 +159,7 @@ public unsafe class SetOptionCommand : CommandTweak {
                 ["normal"] = 3,
                 ["low"] = 4,
                 ["minimum"] = 5
-            }, new() { ["max"] = 0, ["min"] = 5 });
+            }, new() { ["auto"] = 0, ["max"] = 1, ["min"] = 5 });
         }, "cdl") { AllowToggle = true },
         new OptionDefinition<uint>("DirectChat", "DirectChat", OptionGroup.UiControl, ValueType.Boolean, "dc") { AllowToggle = true },
     };
