@@ -151,14 +151,15 @@ public unsafe class SetOptionCommand : CommandTweak {
                 ["m"] = 2, ["max"] = 2, ["l"] = 1, ["s"] = 0,
             });
         }, "dns") { AllowToggle = true },
-        new OptionDefinition<uint>("CharacterDisplayLimit", "DisplayObjectLimitType", OptionGroup.System, () => {
+        new OptionDefinition<uint>("CharacterDisplayLimit", "DisplayObjectLimitType2", OptionGroup.System, () => {
             return (new() {
-                ["maximum"] = 0,
-                ["high"] = 1,
-                ["normal"] = 2,
-                ["low"] = 3,
-                ["minimum"] = 4
-            }, new() { ["max"] = 0, ["min"] = 4 });
+                ["automatic"] = 0,
+                ["maximum"] = 1,
+                ["high"] = 2,
+                ["normal"] = 3,
+                ["low"] = 4,
+                ["minimum"] = 5
+            }, new() { ["max"] = 0, ["min"] = 5 });
         }, "cdl") { AllowToggle = true },
         new OptionDefinition<uint>("DirectChat", "DirectChat", OptionGroup.UiControl, ValueType.Boolean, "dc") { AllowToggle = true },
     };
